@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio Pro",
+  "description": "Premium AI-powered content creation platform containing Text to Speech, Voice Cloning, Text to Image, Text to Video, Motion Control, AI Talking Avatar, Prompt Library, and AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
